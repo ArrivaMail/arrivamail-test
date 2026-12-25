@@ -1,0 +1,18 @@
+{
+  "name": "arrivamail-test",
+  "version": "0.1.0",
+  "description": "Real email inboxes for automated tests. Read sign-up codes and confirmation links in Playwright, Cypress, Vitest, Jest and pytest. No sign-up needed.",
+  "type": "module",
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.mjs" } },
+  "bin": { "arrivamail-test": "cli.mjs" },
+  "files": ["index.mjs", "index.d.ts", "cli.mjs", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/live.test.mjs" },
+  "keywords": ["email-testing", "e2e", "playwright", "cypress", "pytest", "otp", "magic-link", "test-inbox", "verification-code", "arrivamail"],
+  "homepage": "https://arrivamail.com",
+  "repository": { "type": "git", "url": "git+https://github.com/ArrivaMail/arrivamail-test.git" },
+  "author": "ArrivaMail <support@arrivamail.com>",
+  "license": "MIT"
+}
